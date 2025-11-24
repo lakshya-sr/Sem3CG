@@ -64,11 +64,18 @@ void display()
         glColor3ub(0, 166, 81); circle(-distance/2,0,r);
 
     glEnd();
+
+    glBegin(GL_TRIANGLES);
+    glVertex2f(0,0);
+    glVertex2f(1,1);
+    glVertex2f(1,0);
+    glEnd();
+
     glFlush();
 }int main(int argc, char **argv)
-{
+{\
     glutInit(&argc, argv);
-    glutInitDisplayMode(GLUT_SINGLE);
+  r  glutInitDisplayMode(GLUT_SINGLE);
     glutInitWindowSize(683,374);
     glutCreateWindow("Triangle");
     glutDisplayFunc(display);
